@@ -5,6 +5,7 @@ This is how to add a agree to terms button to the additional payment options.
 ## shipping-paypal-modal-content.liquid
 
 Create a snippet named shipping-paypal-modal-content.liquid and add the following code:
+
 `<div class="shipping-paypal-message-background hidden">
   <div class="shipping-paypal-message-modal hidden">
     <div class="close_shipping-paypal-modal">
