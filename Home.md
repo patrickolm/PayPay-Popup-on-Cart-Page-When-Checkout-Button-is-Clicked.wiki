@@ -26,3 +26,95 @@ Create a snippet named shipping-paypal-modal-content.liquid and add the followin
     </div>
   </div>
 </div>
+
+
+## shipping-modal-paypal-button.liquid
+Create a snippet named shipping-modal-paypal-button.liquid and add the following code: This basically replaces the add to cart button and does some popup logic.
+
+<script type="text/javascript">
+  $('.open_shipping-paypal-message-modal, .close_shipping-paypal-modal').click(function(){
+          $('.shipping-paypal-message-modal, .shipping-paypal-message-background').toggleClass('hidden');
+  });
+</script>
+ 
+{% if settings.show-agree-with-terms-and-conditions-checkbox %}
+	<script>
+		$(document).ready(function() {
+	    	//set initial state.
+			$('#agreed').mousedown(function() {
+ 
+			    if (!$(this).is(':checked')) {
+			    	$('.additional-checkout-button--paypal').addClass('enable');
+			    } else {
+			    	$('.additional-checkout-button--paypal').removeClass('enable');
+			    	
+			    }
+			});
+		});
+	</script>
+{% endif %}
+ 
+ 
+<style type="text/css">
+	.hidden {
+	  display: none !important;
+	}
+	.shipping-paypal-message-background {
+	    background: #000000cf !important;
+	    width: 100% !important;
+	    height: 100% !important;
+	    display: block;
+	    position: fixed;
+	    z-index: 222;
+	    top: 50px;
+	}	
+	.shipping-paypal-message-modal {
+	    width: 100%;
+	    background: #fff;
+	    border: 5px double #333;
+	    padding: 15px;
+	    margin-bottom: 20px; 
+	    overflow: hidden;
+	    clear: both;
+	    color: #333;
+	    text-transform: uppercase;
+	    display: block;
+	    text-align: center;
+	    text-decoration: none;
+	    position: absolute;
+	    top: 70px;
+	    position: fixed;
+	    width: 80%;
+	    left: 10%;
+	    z-index: 999;
+	} 
+	.view-cart-btn span {
+	  color: #acacac;
+	  font-style: oblique;
+	}
+	a.view-cart-btn:hover {
+	  opacity: .8;
+	}	
+	.close_shipping-paypal-modal i.fa.fa-times {
+	    color: black !important;
+	    float: right !important;
+	    font-size: 26px !important;
+	}
+	.additional-checkout-button--paypal {
+		opacity: 0.7;
+		pointer-events: none;
+ 
+	}
+	.additional-checkout-button--paypal.enable {
+		opacity: 1;
+		pointer-events: auto;
+	}
+	/*Hides default checkout button*/
+	input.btn.btn-primary.btn-block.btn-main {
+	    display: none;
+	}
+ 
+	.form-actions p {
+	    display: none;
+	}
+</style>
