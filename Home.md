@@ -6,7 +6,7 @@ This is how to add a agree to terms button to the additional payment options.
 
 Create a snippet named shipping-paypal-modal-content.liquid and add the following code:
 
-`<div class="shipping-paypal-message-background hidden">
+<div class="shipping-paypal-message-background hidden">
   <div class="shipping-paypal-message-modal hidden">
     <div class="close_shipping-paypal-modal">
       <i class="fa fa-times" aria-hidden="true"></i>
@@ -25,4 +25,4 @@ Create a snippet named shipping-paypal-modal-content.liquid and add the followin
       {{ content_for_additional_checkout_buttons }}
     </div>
   </div>
-</div>`
+</div>
