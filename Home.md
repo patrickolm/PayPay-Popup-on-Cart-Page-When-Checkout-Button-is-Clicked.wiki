@@ -30,14 +30,14 @@ Create a snippet named shipping-paypal-modal-content.liquid and add the followin
 
 ## shipping-modal-paypal-button.liquid
 Create a snippet named shipping-modal-paypal-button.liquid and add the following code: This basically replaces the add to cart button and does some popup logic.
-
+`
 <script type="text/javascript">
   $('.open_shipping-paypal-message-modal, .close_shipping-paypal-modal').click(function(){
           $('.shipping-paypal-message-modal, .shipping-paypal-message-background').toggleClass('hidden');
   });
 </script>
 
-`
+
 {% if settings.show-agree-with-terms-and-conditions-checkbox %}
 	<script>
 		$(document).ready(function() {
