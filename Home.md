@@ -33,3 +33,4 @@ Create a snippet named shipping-modal-paypal-button.liquid and add the following
 
 
 
+
