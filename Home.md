@@ -36,7 +36,7 @@ Create a snippet named shipping-modal-paypal-button.liquid and add the following
           $('.shipping-paypal-message-modal, .shipping-paypal-message-background').toggleClass('hidden');
   });
 </script>
- 
+` 
 {% if settings.show-agree-with-terms-and-conditions-checkbox %}
 	<script>
 		$(document).ready(function() {
@@ -118,3 +118,4 @@ Create a snippet named shipping-modal-paypal-button.liquid and add the following
 	    display: none;
 	}
 </style>
+`
