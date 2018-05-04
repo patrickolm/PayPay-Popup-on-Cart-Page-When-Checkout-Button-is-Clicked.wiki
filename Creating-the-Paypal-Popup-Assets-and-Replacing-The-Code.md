@@ -1,7 +1,5 @@
 # This is how to add a agree to terms button to the additional payment options.
 
-# Create Snippets
-
 ## Step 1
 ### shipping-paypal-modal-content.liquid
 
