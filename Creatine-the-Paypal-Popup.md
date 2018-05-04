@@ -122,14 +122,15 @@ Create a snippet named shipping-modal-paypal-button.liquid and add the following
 </style>
 ````````
 
-## cart.liquid
+## Step 4
+### cart.liquid
 At the very top of the cart.liquid file add the following code:
 
 ``{% include 'shipping-modal-paypay-content' %}``
 
-## Step 3
-## FIND
-***
+## Step 5
+### FIND
+
 
 Open cart.liquid and Find the following code:
 ```
@@ -141,5 +142,21 @@ Open cart.liquid and Find the following code:
 {% endif %}
 ```
 
+
+### REPLACE
+Replace that code with the following:
+```
+{% if additional_checkout_buttons %}
+    <div class="additional-checkout-buttons">
+        <span class="text-muted">or</span>
+        {% if settings.enable-cart-shipping-popup %}
+            {% include 'shipping-modal-paypal-button' %}
+        {% else %}
+        </br>
+            {{ content_for_additional_checkout_buttons }}
+        {% endif %}
+    </div>
+{% endif %}
+```
 
 
