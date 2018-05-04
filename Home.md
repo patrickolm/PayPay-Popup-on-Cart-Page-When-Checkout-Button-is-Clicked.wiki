@@ -31,6 +31,6 @@ Create a snippet named shipping-paypal-modal-content.liquid and add the followin
 ### shipping-modal-paypal-button.liquid
 Create a snippet named shipping-modal-paypal-button.liquid and add the following code: This basically replaces the add to cart button and does some popup logic.
 
-
+`wefewfefw`
 
 
