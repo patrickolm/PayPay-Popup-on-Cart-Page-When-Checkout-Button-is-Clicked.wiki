@@ -8,7 +8,7 @@ Create a snippet named shipping-modal-content.liquid and add the following code:
     <div class="close_shipping-modal">
       <i class="fa fa-times" aria-hidden="true"></i>
     </div>
-
+ 
     <img class="col-md-8" src="{{ 'cart-shipping-popup-image.jpg' | asset_url }}">
     <div class="col-md-4" style="margin-top: 50px;">
       {% if settings.show-agree-with-terms-and-conditions-checkbox %}
@@ -17,7 +17,7 @@ Create a snippet named shipping-modal-content.liquid and add the following code:
           <label for="agree" style="display: inline;">{% include '__localize' with 'I agree with the terms and conditions.' %}</label>
         </p>
       {% endif %}
-
+ 
       <a href="/cart" class="btn btn-primary" />Continue Shopping</a>
       <a href="/checkout" class="btn btn-primary btn-main btn-continue-checkout" />{% include '__localize' with 'Checkout' %}</a>
     </div>
