@@ -124,7 +124,7 @@ Create a snippet named shipping-modal-paypal-button.liquid and add the following
 ### cart.liquid
 At the very top of the cart.liquid file add the following code:
 
-``{% include 'shipping-modal-paypay-content' %}``
+``{% include 'shipping-modal-paypal-content' %}``
 
 ## Step 5
 ### FIND
