@@ -157,7 +157,7 @@ Replace that code with the following:
           {% endif %}
 ```
 ## JSON SETTINGS
-##3settings_schema.json
+### settings_schema.json
 
 Open settings_schema.json and find the value with Cart (like the code below).
 
