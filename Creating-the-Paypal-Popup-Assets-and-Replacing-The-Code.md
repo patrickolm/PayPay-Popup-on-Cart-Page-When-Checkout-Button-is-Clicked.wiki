@@ -4,7 +4,7 @@
 ### shipping-paypal-modal-content.liquid
 
 Create a snippet named shipping-paypal-modal-content.liquid and add the following code:
-
+```
 <div class="shipping-paypal-message-background hidden">
   <div class="shipping-paypal-message-modal hidden">
     <div class="close_shipping-paypal-modal">
@@ -25,7 +25,7 @@ Create a snippet named shipping-paypal-modal-content.liquid and add the followin
     </div>
   </div>
 </div>
-
+```
 ## Step 2
 ### shipping-modal-paypal-button.liquid
 Create a snippet named shipping-modal-paypal-button.liquid and add the following code: 
@@ -144,17 +144,36 @@ Open cart.liquid and Find the following code:
 ### REPLACE
 Replace that code with the following:
 ```
-{% if additional_checkout_buttons %}
-    <div class="additional-checkout-buttons">
-        <span class="text-muted">or</span>
-        {% if settings.enable-cart-shipping-popup %}
-            {% include 'shipping-modal-paypal-button' %}
-        {% else %}
-        </br>
-            {{ content_for_additional_checkout_buttons }}
-        {% endif %}
-    </div>
-{% endif %}
+          {% if additional_checkout_buttons %}
+              <div class="additional-checkout-buttons">
+                  <span class="text-muted">or</span>
+                  {% if settings.enable-cart-paypal-popup %}
+                      {% include 'shipping-modal-paypal-button' %}
+                  {% else %}
+                  </br>
+                   {{ content_for_additional_checkout_buttons }}   
+                  {% endif %}
+              </div>
+          {% endif %}
+```
+## JSON SETTINGS
+##3settings_schema.json
+
+Open settings_schema.json and find the value with Cart (like the code below).
+
+```
+  {
+    "name": "Cart",
+    "settings": [
 ```
 
+Below that code add the following:
 
+```
+      {
+        "type": "checkbox",
+        "id": "enable-cart-paypal-popup",
+        "label": "Enable cart PayPal popup message",
+        "default": true
+      },
+```
