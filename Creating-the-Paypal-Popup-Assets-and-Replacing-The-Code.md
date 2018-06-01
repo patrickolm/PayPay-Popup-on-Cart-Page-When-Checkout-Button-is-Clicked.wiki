@@ -11,7 +11,7 @@ Create a snippet named shipping-paypal-modal-content.liquid and add the followin
       <i class="fa fa-times" aria-hidden="true"></i>
     </div>
 
-    <img class="col-md-7" src="{{ 'cart-shipping-popup-image.jpg' | asset_url }}">
+    <img class="col-md-7" src="{{ 'cart-paypal-popup-image.jpg' | asset_url }}">
     <div class="col-md-5" style="margin-top: 50px;">
       {% if settings.show-agree-with-terms-and-conditions-checkbox %}
         <p style="float:none; text-align:left; clear: both; margin: 10px 12px;">
