@@ -119,14 +119,7 @@ Create a snippet named shipping-modal-paypal-button.liquid and add the following
 		opacity: 1;
 		pointer-events: auto;
 	}
-	/*Hides default checkout button*/
-	input.btn.btn-primary.btn-block.btn-main {
-	    display: none;
-	}
 
-	.form-actions p {
-	    display: none;
-	}
 	@media (max-width:767px) {
 		.additional-checkout-button--paypal,
 		.additional-checkout-button--paypal-express {
