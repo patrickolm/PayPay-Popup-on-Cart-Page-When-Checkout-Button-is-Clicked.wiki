@@ -178,4 +178,9 @@ Below that code add the following:
         "label": "Enable cart PayPal popup message",
         "default": true
       },
+      {
+        "type": "image",
+        "id": "cart-paypal-popup-image.jpg",
+        "label": "cart paypal popup message image"
+      },  
 ```
