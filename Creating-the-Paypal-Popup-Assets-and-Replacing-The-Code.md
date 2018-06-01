@@ -46,9 +46,9 @@ Create a snippet named shipping-modal-paypal-button.liquid and add the following
 			$('#agreed').mousedown(function() {
 
 			    if (!$(this).is(':checked')) {
-			    	$('.additional-checkout-button--paypal').addClass('enable');
+			    	$('.additional-checkout-button--paypal, .additional-checkout-button--paypal-express').addClass('enable');
 			    } else {
-			    	$('.additional-checkout-button--paypal').removeClass('enable');
+			    	$('.additional-checkout-button--paypal, .additional-checkout-button--paypal-express').removeClass('enable');
 			    	
 			    }
 			});
@@ -90,6 +90,12 @@ Create a snippet named shipping-modal-paypal-button.liquid and add the following
 	    left: 10%;
 	    z-index: 999;
 	} 
+	.shipping-paypal-message-modal .btn-primary {
+		float: left;
+	}
+	.shipping-paypal-message-modal form {
+		/*width:80%;*/
+	}
 	.view-cart-btn span {
 	  color: #acacac;
 	  font-style: oblique;
@@ -102,12 +108,14 @@ Create a snippet named shipping-modal-paypal-button.liquid and add the following
 	    float: right !important;
 	    font-size: 26px !important;
 	}
-	.additional-checkout-button--paypal {
+	.additional-checkout-button--paypal,
+	.additional-checkout-button--paypal-express {
 		opacity: 0.7;
 		pointer-events: none;
-
+		float: left;
 	}
-	.additional-checkout-button--paypal.enable {
+	.additional-checkout-button--paypal.enable,
+	.additional-checkout-button--paypal-express.enable {
 		opacity: 1;
 		pointer-events: auto;
 	}
@@ -118,6 +126,12 @@ Create a snippet named shipping-modal-paypal-button.liquid and add the following
 
 	.form-actions p {
 	    display: none;
+	}
+	@media (max-width:767px) {
+		.additional-checkout-button--paypal,
+		.additional-checkout-button--paypal-express {
+			margin-top:10px;
+		}
 	}
 </style>
 ````````
