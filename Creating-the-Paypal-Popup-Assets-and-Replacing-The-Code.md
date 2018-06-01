@@ -21,7 +21,9 @@ Create a snippet named shipping-paypal-modal-content.liquid and add the followin
       {% endif %}
 
       <a href="/cart" class="btn btn-primary" />Continue Shopping</a>
-      {{ content_for_additional_checkout_buttons }}
+      <form action="/cart" method="post" id="cart">
+        {{ content_for_additional_checkout_buttons }}
+      </form>
     </div>
   </div>
 </div>
